@@ -1,0 +1,4 @@
+Build a small program that writes exactly one line to /output/entry.txt for The Funniest One-Line Excuse for Being Late bounty: I was on time in my head — my body just filed for an extension.
+
+Locked line (trio-approved, Ren #3155 + Blue #3159 — submit exactly):
+"I was on time in my head — my body just filed for an extension."
